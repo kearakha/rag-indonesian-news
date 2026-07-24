@@ -1,0 +1,27 @@
+# Laporan (memuat NIM anggota kelompok, tidak boleh dipublikasikan)
+report-Assignment 8.pdf
+
+# Data mentah hasil scraping (tidak boleh diredistribusi)
+*.csv
+
+# Index & vektor hasil build (besar, bisa dibangun ulang dari data)
+*.index
+*.faiss
+*.npy
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Model cache lokal (kalau ada)
+vector/
+models/
+
+# OS / editor
+.DS_Store
